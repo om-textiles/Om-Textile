@@ -1,14 +1,15 @@
-/*
-  OM TEXTILES SITE SETTINGS
-  1. Replace the WhatsApp number below with your full Indian number, digits only, e.g. 919876543210.
-  2. Add your shop address and map link.
-  3. After setting up your Google Sheet, paste the published CSV URL into SHEET_CSV_URL.
-*/
-window.OM_CONFIG = {
-  brandName: "OM Textiles",
-  whatsappNumber: "91XXXXXXXXXX",
-  storeAddress: "Add your full shop address, Surat, Gujarat",
-  mapUrl: "https://maps.google.com/",
-  sheetCsvUrl: "", // Paste the published Google Sheets CSV URL here.
-  currency: "INR"
+// OM Textiles — the only settings you should ever need to change.
+// Product details are NOT here; they come from your product sheet.
+
+var OM_CONFIG = {
+  // Paste your Google Sheet "Publish to web" CSV link between the quotes.
+  // While this is empty, the site reads the products.csv file in this folder.
+  SHEET_CSV_URL: "",
+
+  // Your WhatsApp number with country code, digits only (example: 919876543210).
+  // When filled in, every product shows an "Enquire on WhatsApp" button.
+  // Leave empty to hide the button.
+  WHATSAPP_NUMBER: "",
+
+  SHOP_NAME: "OM Textiles"
 };

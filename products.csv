@@ -1,0 +1,13 @@
+id,name,category,price,fabric,colors,photos,tag,available,description
+S001,Cotton Printed Saree,Sarees,250,Cotton,Red;Blue;Green,,Daily Wear,yes,"Light everyday saree with a bold printed pattern."
+S002,Banarasi Silk Saree,Sarees,1800,Banarasi Silk,Maroon;Teal;Gold,,Banarasi,yes,"Woven pattern with a rich border, made for festive occasions."
+S003,Embroidered Georgette Saree,Sarees,2400,Georgette,Pink;Navy,,Handwork,yes,"Soft georgette with hand embroidery along the border and pallu."
+S004,Zari Border Saree,Sarees,3200,Silk Blend,Peacock Green;Wine,,Handwork,yes,"Silk blend saree finished with a zari border."
+S005,Heavy Work Bridal Lehenga,Lehengas,9500,Net with Embroidery,Red;Maroon,,Bridal,yes,"Fully worked lehenga set for the bride, with dupatta."
+S006,Sequin Reception Lehenga,Lehengas,6000,Georgette,Wine;Emerald,,Reception,yes,"Sequin work lehenga for receptions and evening events."
+S007,Mirror Work Lehenga,Lehengas,4200,Cotton Silk,Yellow;Pink;Orange,,Sangeet,yes,"Colourful mirror work lehenga, easy to dance in."
+K001,Straight Cotton Kurti,Kurtis,399,Cotton,White;Mustard;Sky Blue,,Daily Wear,yes,"Plain straight-cut kurti for everyday wear."
+K002,Anarkali Kurti,Kurtis,899,Rayon,Maroon;Navy;Bottle Green,,Festive,yes,"Flared anarkali cut with a printed yoke."
+K003,Printed A-Line Kurti,Kurtis,549,Rayon,Pink;Teal,,Daily Wear,yes,"A-line kurti with an all-over print."
+K004,Embroidered Kurti Set,Kurtis,1299,Cotton Silk,Peach;Lavender,,Festive,yes,"Kurti with matching bottom and dupatta."
+K005,Straight Cut Office Kurti,Kurtis,649,Cotton Blend,Grey;Blue,,Office Wear,no,"Simple straight-cut kurti for work."
