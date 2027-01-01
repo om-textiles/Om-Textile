@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8d5d8">
+  <title>OM Textiles | Sarees, Lehengas &amp; Kurtis in Surat</title>
+  <meta name="description" content="Browse sarees, lehengas and kurtis from OM Textiles, Surat. See the designs online, then visit the shop.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="OM Textiles home">OM <span>TEXTILES</span></a>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="Search designs, fabric or colour" aria-label="Search designs">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    </div>
+    <div class="header-actions"><a id="headerWa" class="button button-dark" href="#contact" hidden>WhatsApp us</a></div>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#top">Home</a>
+      <a href="#catalog" data-filter="" class="active">All Designs</a>
+      <span id="navCats" class="nav-cats"></span>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#location">Store Location</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">The OM Textiles collection</p>
+        <h1>Effortless Elegance for Every Occasion</h1>
+        <p class="hero-description">Sarees, lehengas and kurtis picked for colour, comfort and the occasion. Browse the designs here, then visit our shop in Surat to see them in person.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#catalog">Shop Now</a>
+          <a class="button button-light" href="#location">Visit the Shop</a>
+        </div>
+      </div>
+      <div class="hero-art" id="heroArt" aria-hidden="true"><span class="monogram">OM</span></div>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Find your style</p>
+          <h2 id="catalogTitle">All Designs</h2>
+        </div>
+        <div class="catalog-controls">
+          <select id="categorySelect" aria-label="Filter by category"><option value="">All categories</option></select>
+          <select id="sortSelect" aria-label="Sort designs">
+            <option value="newest">Newest first</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+        </div>
+      </div>
+      <p class="catalog-status" id="status" role="status">Loading designs…</p>
+      <div class="product-grid" id="grid"></div>
+    </section>
+
+    <section class="about-strip" id="about">
+      <p class="eyebrow">About us</p>
+      <h2>Come and see the designs in person</h2>
+      <p>OM Textiles is a shop in Surat, Gujarat. The collection here grows as new designs arrive, so check back often. Found something you like? Message us on WhatsApp or visit the shop to see the fabric and colours for yourself.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand footer-brand" href="#top">OM <span>TEXTILES</span></a>
+      <p style="margin-top:12px;">Sarees, lehengas and kurtis from Surat.</p>
+    </div>
+    <div id="contact">
+      <h3>Contact Us</h3>
+      <div id="contactBody"></div>
+    </div>
+    <div id="location">
+      <h3>Store Location</h3>
+      <div id="locationBody"></div>
+    </div>
+    <p class="copyright">© OM Textiles. Photos are for reference; colours may look slightly different on screen.</p>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+      <div class="modal-gallery">
+        <div class="modal-main-image-wrap" id="modalMain"></div>
+        <div class="modal-thumbnails" id="modalThumbs"></div>
+      </div>
+      <div class="modal-info" id="modalInfo"></div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="catalog.js"></script>
+</body>
+</html>
